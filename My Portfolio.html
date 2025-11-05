@@ -1,0 +1,192 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Website </title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  font-family: 'Comic Sans MS', 'Poppins', cursive;
+  background-color: #ff8fab;;
+  color: #444;
+  text-align: center;
+  line-height: 1.6;
+}
+
+/* HEADER */
+.hero {
+  background: linear-gradient(180deg, #ffd6e0, #fff0f6);
+  padding: 60px 20px;
+  border-bottom: 4px solid #ffb6c1;
+}
+
+.profile-pic {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 4px solid white;
+  box-shadow: 0 4px 8px rgba(255, 192, 203, 0.5);
+  margin-bottom: 15px;
+}
+
+h1 {
+  font-size: 2.2rem;
+  color: #ff4d6d;
+}
+
+p {
+  font-size: 1rem;
+  margin-top: 10px;
+}
+
+.cute-btn {
+  display: inline-block;
+  background-color: #ffb6c1;
+  color: white;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-weight: bold;
+  margin-top: 15px;
+  transition: background 0.3s ease;
+}
+
+.cute-btn:hover {
+  background-color: #ff8fab;
+}
+
+/* SECTION STYLES */
+section {
+  padding: 50px 20px;
+}
+
+#about {
+  background-color: #fff0f6;
+  color: #333;
+  border-radius: 20px;
+  width: 80%;
+  margin: 30px auto;
+  box-shadow: 0 3px 8px rgba(255, 182, 193, 0.4);
+}
+
+h2 {
+  color: #ff4d6d;
+  margin-bottom: 15px;
+  font-size: 1.8rem;
+}
+
+/* GALLERY */
+#gallery {
+  background-color: #fdf2f8;
+}
+
+.gallery {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.gallery img {
+  width: 250px;
+  height: auto;
+  border-radius: 20px;
+  box-shadow: 0 3px 10px rgba(255, 182, 193, 0.4);
+  transition: transform 0.3s ease;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+}
+
+/* CONTACT */
+#contact {
+  background-color: #fff0f6;
+}
+
+#contact a {
+  color: #ff4d6d;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+#contact a:hover {
+  text-decoration: underline;
+}
+
+/* FOOTER */
+footer {
+  background-color: #ffd6e0;
+  padding: 15px;
+  color: #555;
+  font-size: 0.9rem;
+  border-top: 2px solid #ffb6c1;
+}
+
+/* MOBILE FRIENDLY */
+@media (max-width: 768px) {
+  .gallery img {
+    width: 90%;
+  }
+}
+
+  </style>
+</head>
+<body>
+
+  <!-- HEADER / INTRO -->
+  <header class="hero">
+    <img src="c:\Users\DepEd\Pictures\Saved Pictures\Messenger_creation_6466E27C-DA27-4086-B395-FAF92129AAD8.jpeg" alt="My Photo" class="profile-pic">
+    <h1>Hi, I'm Joanaly MOñera Beriño</h1>
+    <p>Welcome to my personal website </p>
+    <a href="#about" class="cute-btn">Learn More</a>
+  </header>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2>About Me </h2>
+    <p>
+      Hi yeahh! I'm JOANALY MOÑERA BERIÑO sixteen years old from brgy. San Vicente Catbalogan City Samar, I'm student who is passionate about learning, 
+       improving myself, and pursuing my dreams.  One of my greatest passions is dancing/travelling/eating and listening to music. I believe that with hardwork i can achieve my goals and inspire others.
+
+      This little website is my digital diary — filled with love and creativity 
+    </p>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery">
+    <h2>My Gallery </h2>
+    <div class="gallery">
+      <img src="c:\Users\DepEd\Pictures\Saved Pictures\Screenshot_2025-10-25-21-45-46-47.jpg" alt="Photo 1">
+      <img src="c:\Users\DepEd\Pictures\Saved Pictures\received_1150945956969750.jpeg" alt="Photo 2">
+      <img src="c:\Users\DepEd\Pictures\Saved Pictures\1760698768804.jpg" alt="Photo 3">
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2>Let’s Stay Connected 💌</h2>
+    <p>You can reach me anytime through the following </p>
+    <ul>
+      <li>Email: <a href="joanalyberino528@gtmail.com">joanalyberino528@gmail.com</a></li>
+      <li>Facebook: <a href="https://www.facebook.com/me/" target="_blank">Joana Beriño</a></li>
+    </ul>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>Made with love 💕 by JoanaB.</p>
+  </footer>
+
+</body>
+</html>
